@@ -1,5 +1,5 @@
 - 👋 Hi, @xdziuba here!
-- 🔞 21 yo
+- 🔞 22 yo
 - 👀 Electronics / IT / Music
 
 <!---
