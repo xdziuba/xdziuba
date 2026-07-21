@@ -1,18 +1,80 @@
-# 💫 About Me:
-👋 Hi, @xdziuba here!<br>🔞 23 yo<br>👀 Electronics / IT / Music
+<div align="center">
 
+# Hi, I'm Paweł 👋
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dziubahere) 
+### Full-stack developer focused on AI-powered web applications
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white) ![Quasar](https://img.shields.io/badge/Quasar-16B7FB?style=for-the-badge&logo=quasar&logoColor=black) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
+I enjoy building useful products that connect **clean backend APIs**,
+**modern web interfaces**, and **practical AI integrations**.
+
+<p>
+  <a href="https://github.com/xdziuba?tab=followers">
+    <img src="https://img.shields.io/github/followers/xdziuba?label=Followers&style=for-the-badge&logo=github" alt="GitHub followers" />
+  </a>
+  <a href="https://instagram.com/dziubahere">
+    <img src="https://img.shields.io/badge/Instagram-dziubahere-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=xdziuba&style=for-the-badge" alt="Profile views" />
+</p>
+
+</div>
+
+---
+
+## 👨‍💻 About me
+
+* 💻 I turn ideas into working full-stack applications.
+* 🤖 I'm especially interested in AI integrations, backend APIs, automation, and modern frontend development.
+* 🧪 I care about maintainable code, testing, containerization, and clear project documentation.
+* 🔧 I also enjoy electronics, Raspberry Pi, Arduino, and practical side projects.
+* 🎵 Outside programming, I'm interested in music and audio-related projects.
+
+---
+
+## 🚀 Featured projects
+
+| Project                                                       | Description                                                                                               | Main technologies                                 |
+| ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| [**What2Buy**](https://github.com/xdziuba/what2buy)           | AI-powered application for finding and comparing product offers using natural-language queries.           | FastAPI, LangChain, OpenAI, Vue 3, Quasar, Docker |
+| [**GeoPic**](https://github.com/xdziuba/GeoPic)               | Location-based social PWA for publishing photos with GPS data, maps, likes, comments, and authentication. | Vue 3, Firebase, Leaflet, Bootstrap, PWA          |
+| [**CarPartsEShop**](https://github.com/xdziuba/CarPartsEShop) | ASP.NET Core project for an online car-parts store, including REST endpoints and dedicated test projects. | C#, ASP.NET Core, Entity Framework, Docker        |
+| [**PyRadio**](https://github.com/xdziuba/PyRadio)             | Lightweight desktop radio stream player created in Python for Windows.                                    | Python, Dear PyGui, PyMiniaudio                   |
+
+---
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,js,ts,vue,vite,nodejs,html,css,bootstrap,firebase,supabase,docker,nginx,git,github,raspberrypi,arduino&perline=10" alt="Technology stack" />
+
+<br />
+
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+
+</div>
+
+---
+
+## 📊 GitHub statistics
+
+<div align="center">
+
 ![](https://github-readme-stats.shion.dev/api?username=xdziuba&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=xdziuba&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=xdziuba&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=xdziuba&icon=0&color=0)](https://visitcount.itsvg.in)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+<div align="center">
+
+### Thanks for visiting! 🚀
+
+Feel free to explore my repositories and follow my future projects.
+
+</div>
