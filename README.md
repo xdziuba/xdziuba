@@ -8,7 +8,7 @@ I build software that takes something loose (a question in plain language, a GPS
 
 <br>
 
-### Recent work
+<img src="assets/divider-work.svg" width="100%" alt="01 Recent work">
 
 | when | project | what it is |
 | :--- | :--- | :--- |
@@ -35,7 +35,7 @@ I build software that takes something loose (a question in plain language, a GPS
 
 <br>
 
-### What I reach for
+<img src="assets/divider-stack.svg" width="100%" alt="02 What I reach for">
 
 **Interfaces** &nbsp; React, Vue 3, Electron, xterm.js, Quasar, Leaflet<br>
 **AI** &nbsp; OpenAI (Responses, Realtime), Anthropic API, LangChain, MCP, structured output<br>
@@ -44,6 +44,8 @@ I build software that takes something loose (a question in plain language, a GPS
 **Shipping** &nbsp; Docker, nginx, electron-builder, GitHub Actions
 
 <br>
+
+<img src="assets/divider-activity.svg" width="100%" alt="03 Activity">
 
 <img src="assets/activity.svg" width="100%" alt="Weekly GitHub activity over the last 12 months, contribution totals and languages by code size.">
 
