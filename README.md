@@ -1,80 +1,50 @@
-<div align="center">
+<a href="https://portfolio.notmybeer.pl/">
+  <img src="assets/header.svg" width="100%" alt="Paweł Dziuba, junior full-stack AI developer. Signal in, structure out.">
+</a>
 
-# Hi, I'm Paweł 👋
+I build software that takes something loose (a question in plain language, a GPS fix, a raw byte stream) and returns something typed and useful. Mostly backend APIs, web and desktop interfaces, and the AI plumbing between them. Lately also further down the stack: Android TV firmware and a Chromium build.
 
-### Full-stack developer focused on AI-powered web applications
+[portfolio](https://portfolio.notmybeer.pl/) &nbsp;/&nbsp; [instagram](https://instagram.com/dziubahere)
 
-I enjoy building useful products that connect **clean backend APIs**,
-**modern web interfaces**, and **practical AI integrations**.
+<br>
 
-<p>
-  <a href="https://github.com/xdziuba?tab=followers">
-    <img src="https://img.shields.io/github/followers/xdziuba?label=Followers&style=for-the-badge&logo=github" alt="GitHub followers" />
-  </a>
-  <a href="https://instagram.com/dziubahere">
-    <img src="https://img.shields.io/badge/Instagram-dziubahere-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=xdziuba&style=for-the-badge" alt="Profile views" />
-</p>
+### Recent work
 
-</div>
+| when | project | what it is |
+| :--- | :--- | :--- |
+| `2026.12` | **[ayot-player](https://github.com/xdziuba/ayot-player)** | Unofficial live TV player for Android TV, built to be driven from the remote: EPG, favourites, quick zapping, self-updates.<br><sub>JavaScript · Java · Shaka Player</sub> |
+| `2026.12` | **[mortal-t1-lightrom](https://github.com/xdziuba/mortal-t1-lightrom)** | Cleaned-up Google TV firmware for a cheap RK3528 box. Removes the faked RAM figure, a silent installer and the bloat; adds SmartTube and HDMI-CEC.<br><sub>Shell · Java · Android</sub> |
+| `2026.11` | **[prism-browser](https://github.com/xdziuba/prism-browser)** | Chromium build for developers with an AI side panel whose tools run behind explicit permissions and approvals. Work in progress.<br><sub>C++ · Chromium · OpenAI Responses API</sub> |
+| `2026.07` | **[raspi-gpt-companion](https://github.com/xdziuba/raspi-gpt-companion)** | The brain of a small social robot: speech-to-speech over OpenAI Realtime, camera input, SQLite memory, local face recognition, a 2D simulator before the Raspberry Pi.<br><sub>Python · OpenAI Realtime · SQLite</sub> |
+| `2026.07` | **[LumaShell](https://github.com/xdziuba/LumaShell)** | Terminal for Windows with SSH, serial and raw sockets behind one byte-stream interface, plugins and an AI agent that asks before it runs anything.<br><sub>TypeScript · Electron · xterm.js</sub> |
+| `2026.07` | **[portfolio](https://github.com/xdziuba/portfolio)** | The site linked above, in English and Polish.<br><sub>Next.js · React · Tailwind</sub> |
 
----
+<details>
+<summary><b>Earlier</b> (thesis, coursework, first projects)</summary>
+<br>
 
-## 👨‍💻 About me
+| when | project | what it is |
+| :--- | :--- | :--- |
+| `2026.05` | **[GeoPic](https://github.com/xdziuba/GeoPic)** | Photo-sharing PWA that stores where each picture was taken, with a map, likes and comments.<br><sub>Vue 3 · Firebase · Leaflet</sub> |
+| `2026.01` | **[what2buy](https://github.com/xdziuba/what2buy)** | Bachelor's thesis. Ask for a product in plain language, get offers compared across marketplaces; the LLM answer is forced into a Pydantic schema.<br><sub>FastAPI · LangChain · Vue 3 · Docker</sub> |
+| `2025.06` | **[CarPartsEShop](https://github.com/xdziuba/CarPartsEShop)** | Car-parts shop backend with JWT roles, a service layer and xUnit tests.<br><sub>C# · ASP.NET Core · EF Core</sub> |
+| `2024.06` | **[PyRadio](https://github.com/xdziuba/PyRadio)** | Small internet radio player for Windows.<br><sub>Python · Dear PyGui</sub> |
+| `2024.04` | **[Simple-MRP-System](https://github.com/xdziuba/Simple-MRP-System)** | Simple material requirements planning system with a web UI.<br><sub>Python · NiceGUI</sub> |
 
-* 💻 I turn ideas into working full-stack applications.
-* 🤖 I'm especially interested in AI integrations, backend APIs, automation, and modern frontend development.
-* 🧪 I care about maintainable code, testing, containerization, and clear project documentation.
-* 🔧 I also enjoy electronics, Raspberry Pi, Arduino, and practical side projects.
-* 🎵 Outside programming, I'm interested in music and audio-related projects.
+</details>
 
----
+<br>
 
-## 🚀 Featured projects
+### What I reach for
 
-| Project                                                       | Description                                                                                               | Main technologies                                 |
-| ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| [**What2Buy**](https://github.com/xdziuba/what2buy)           | AI-powered application for finding and comparing product offers using natural-language queries.           | FastAPI, LangChain, OpenAI, Vue 3, Quasar, Docker |
-| [**GeoPic**](https://github.com/xdziuba/GeoPic)               | Location-based social PWA for publishing photos with GPS data, maps, likes, comments, and authentication. | Vue 3, Firebase, Leaflet, Bootstrap, PWA          |
-| [**CarPartsEShop**](https://github.com/xdziuba/CarPartsEShop) | ASP.NET Core project for an online car-parts store, including REST endpoints and dedicated test projects. | C#, ASP.NET Core, Entity Framework, Docker        |
-| [**PyRadio**](https://github.com/xdziuba/PyRadio)             | Lightweight desktop radio stream player created in Python for Windows.                                    | Python, Dear PyGui, PyMiniaudio                   |
+**Interfaces** &nbsp; React, Vue 3, Electron, xterm.js, Quasar, Leaflet<br>
+**AI** &nbsp; OpenAI (Responses, Realtime), Anthropic API, LangChain, MCP, structured output<br>
+**Backend** &nbsp; FastAPI, ASP.NET Core, EF Core, Pydantic, SQLite, Firebase<br>
+**Low level** &nbsp; Chromium, Android / AOSP, node-pty, SSH, serial, sockets<br>
+**Shipping** &nbsp; Docker, nginx, electron-builder, GitHub Actions
 
----
+<br>
 
-## 🛠️ Tech stack
+<img src="assets/activity.svg" width="100%" alt="Weekly GitHub activity over the last 12 months, contribution totals and languages by code size.">
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,js,ts,vue,vite,nodejs,html,css,bootstrap,firebase,supabase,docker,nginx,git,github,raspberrypi,arduino&perline=10" alt="Technology stack" />
-
-<br />
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-
-</div>
-
----
-
-## 📊 GitHub statistics
-
-<div align="center">
-
-![](https://github-readme-stats.shion.dev/api?username=xdziuba&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=xdziuba&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=xdziuba&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for visiting! 🚀
-
-Feel free to explore my repositories and follow my future projects.
-
-</div>
+<sub>The card above is drawn by <a href="scripts/activity.py">a small script</a> that runs every Monday. Away from the keyboard: electronics, Raspberry Pi, Arduino and music.</sub>
