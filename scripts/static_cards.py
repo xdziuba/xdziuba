@@ -33,7 +33,7 @@ def header():
     step = 2  # % of the 10 s loop per typed character
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-labelledby="t d">
   <title id="t">Paweł Dziuba</title>
-  <desc id="d">Junior Full-stack AI Developer. Portfolio at portfolio.notmybeer.pl</desc>
+  <desc id="d">Junior Full-stack AI Developer. Portfolio at dziubahere.dev</desc>
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".035"/>
@@ -75,8 +75,8 @@ def header():
   <g class="mono fade f2" font-size="12">
     <circle cx="48" cy="330" r="4" fill="{MINT}" filter="url(#dotglow)"/>
     <circle cx="48" cy="330" r="3.5" fill="{MINT}"/>
-    <text x="62" y="334" fill="{FAINT}">open <tspan fill="{MUTED}">portfolio.notmybeer.pl</tspan></text>
-    <rect class="blink" x="263" y="322" width="7" height="14" fill="{MINT}"/>
+    <text x="62" y="334" fill="{FAINT}">open <tspan fill="{MUTED}">dziubahere.dev</tspan></text>
+    <rect class="blink" x="205" y="322" width="7" height="14" fill="{MINT}"/>
   </g>
 
   <!-- the monitor: types ./portfolio, presses enter, prints, clears, repeats -->
@@ -88,7 +88,7 @@ def header():
       <text x="494" y="{prompt_y}" fill="{MINT}" font-weight="700">~/dziuba $</text>
       <text x="{cmd_x}" y="{prompt_y}" fill="{TEXT}">{typed(cmd, "c")}</text>
       <g class="move"><rect class="cur1" x="{cmd_x}" y="{prompt_y - 12}" width="8" height="15" fill="{MINT}"/></g>
-      <text class="out o1" x="494" y="{prompt_y + 30}" fill="{FAINT}">connecting to portfolio.notmybeer.pl</text>
+      <text class="out o1" x="494" y="{prompt_y + 30}" fill="{FAINT}">connecting to dziubahere.dev</text>
       <text class="out o2" x="494" y="{prompt_y + 54}" fill="{MUTED}"><tspan fill="{MINT}">ok</tspan> opened in a new tab</text>
       <text class="out o3" x="494" y="{prompt_y + 90}" fill="{MINT}" font-weight="700">~/dziuba $</text>
       <g class="out o3"><rect class="blink" x="{cmd_x}" y="{prompt_y + 78}" width="8" height="15" fill="{MINT}"/></g>

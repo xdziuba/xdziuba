@@ -1,10 +1,10 @@
-<a href="https://portfolio.notmybeer.pl/">
-  <img src="assets/header.svg" width="100%" alt="Paweł Dziuba, Junior Full-stack AI Developer. Portfolio at portfolio.notmybeer.pl">
+<a href="https://dziubahere.dev/">
+  <img src="assets/header.svg" width="100%" alt="Paweł Dziuba, Junior Full-stack AI Developer. Portfolio at dziubahere.dev">
 </a>
 
 I build software across the stack: web apps, an Electron terminal, Android TV apps and firmware, and AI features where the model has to ask before it acts.
 
-[portfolio](https://portfolio.notmybeer.pl/) &nbsp;/&nbsp; [instagram](https://instagram.com/dziubahere)
+[portfolio](https://dziubahere.dev/) &nbsp;/&nbsp; [instagram](https://instagram.com/dziubahere)
 
 <br>
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-labelledby="t d">
   <title id="t">Paweł Dziuba</title>
-  <desc id="d">Junior Full-stack AI Developer. Portfolio at portfolio.notmybeer.pl</desc>
+  <desc id="d">Junior Full-stack AI Developer. Portfolio at dziubahere.dev</desc>
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".035"/>
@@ -42,8 +42,8 @@
   <g class="mono fade f2" font-size="12">
     <circle cx="48" cy="330" r="4" fill="#7cffc4" filter="url(#dotglow)"/>
     <circle cx="48" cy="330" r="3.5" fill="#7cffc4"/>
-    <text x="62" y="334" fill="#75757d">open <tspan fill="#a1a1a8">portfolio.notmybeer.pl</tspan></text>
-    <rect class="blink" x="263" y="322" width="7" height="14" fill="#7cffc4"/>
+    <text x="62" y="334" fill="#75757d">open <tspan fill="#a1a1a8">dziubahere.dev</tspan></text>
+    <rect class="blink" x="205" y="322" width="7" height="14" fill="#7cffc4"/>
   </g>
 
   <!-- the monitor: types ./portfolio, presses enter, prints, clears, repeats -->
@@ -55,7 +55,7 @@
       <text x="494" y="124" fill="#7cffc4" font-weight="700">~/dziuba $</text>
       <text x="586.4" y="124" fill="#f2f2f3"><tspan class="c" style="--i:0">.</tspan><tspan class="c" style="--i:1">/</tspan><tspan class="c" style="--i:2">p</tspan><tspan class="c" style="--i:3">o</tspan><tspan class="c" style="--i:4">r</tspan><tspan class="c" style="--i:5">t</tspan><tspan class="c" style="--i:6">f</tspan><tspan class="c" style="--i:7">o</tspan><tspan class="c" style="--i:8">l</tspan><tspan class="c" style="--i:9">i</tspan><tspan class="c" style="--i:10">o</tspan></text>
       <g class="move"><rect class="cur1" x="586.4" y="112" width="8" height="15" fill="#7cffc4"/></g>
-      <text class="out o1" x="494" y="154" fill="#75757d">connecting to portfolio.notmybeer.pl</text>
+      <text class="out o1" x="494" y="154" fill="#75757d">connecting to dziubahere.dev</text>
       <text class="out o2" x="494" y="178" fill="#a1a1a8"><tspan fill="#7cffc4">ok</tspan> opened in a new tab</text>
       <text class="out o3" x="494" y="214" fill="#7cffc4" font-weight="700">~/dziuba $</text>
       <g class="out o3"><rect class="blink" x="586.4" y="202" width="8" height="15" fill="#7cffc4"/></g>
