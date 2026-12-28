@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-labelledby="t">
-  <title id="t">GitHub activity of xdziuba: 2357 contributions in the last year across 19 public repositories.</title>
+  <title id="t">GitHub activity of xdziuba: 2502 contributions in the last year across 20 public repositories.</title>
   <defs>
     <linearGradient id="ln" x1="48" x2="832" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#7cffc4" stop-opacity=".45"/><stop offset="1" stop-color="#7cffc4"/>
@@ -19,7 +19,7 @@
   <g class="mono" font-size="12" fill="#75757d">
     <circle cx="22" cy="22" r="6" fill="#ff5f57" fill-opacity=".8"/><circle cx="40" cy="22" r="6" fill="#febc2e" fill-opacity=".8"/><circle cx="58" cy="22" r="6" fill="#28c840" fill-opacity=".8"/>
     <text x="80" y="26">pawel@dziuba: ~/activity</text>
-    <text x="856" y="26" text-anchor="end">updated 2026-12-21</text>
+    <text x="856" y="26" text-anchor="end">updated 2026-12-28</text>
   </g>
   <path d="M0 44.5H880" stroke="#fff" stroke-opacity=".08"/>
 
@@ -30,23 +30,23 @@
   <g stroke="#fff" stroke-opacity=".05">
     <line x1="48" x2="832" y1="92" y2="92"/><line x1="48" x2="832" y1="144.0" y2="144.0"/><line x1="48" x2="832" y1="196" y2="196"/>
   </g>
-  <path class="area" d="M48.0 195.7 L63.1 196.0 L78.2 195.0 L93.2 194.7 L108.3 194.5 L123.4 196.0 L138.5 196.0 L153.5 196.0 L168.6 196.0 L183.7 196.0 L198.8 196.0 L213.8 196.0 L228.9 196.0 L244.0 196.0 L259.1 196.0 L274.2 195.5 L289.2 195.2 L304.3 196.0 L319.4 194.2 L334.5 195.0 L349.5 196.0 L364.6 196.0 L379.7 196.0 L394.8 196.0 L409.8 196.0 L424.9 196.0 L440.0 195.2 L455.1 191.5 L470.2 191.5 L485.2 174.9 L500.3 172.1 L515.4 172.6 L530.5 182.2 L545.5 181.7 L560.6 171.4 L575.7 192.0 L590.8 178.4 L605.8 168.1 L620.9 179.2 L636.0 182.2 L651.1 180.2 L666.2 184.9 L681.2 158.3 L696.3 175.7 L711.4 178.2 L726.5 167.4 L741.5 187.7 L756.6 170.4 L771.7 184.7 L786.8 159.8 L801.8 92.0 L816.9 146.8 L832.0 189.0 L832 196 L48 196 Z" fill="url(#ar)"/>
-  <path class="line" d="M48.0 195.7 L63.1 196.0 L78.2 195.0 L93.2 194.7 L108.3 194.5 L123.4 196.0 L138.5 196.0 L153.5 196.0 L168.6 196.0 L183.7 196.0 L198.8 196.0 L213.8 196.0 L228.9 196.0 L244.0 196.0 L259.1 196.0 L274.2 195.5 L289.2 195.2 L304.3 196.0 L319.4 194.2 L334.5 195.0 L349.5 196.0 L364.6 196.0 L379.7 196.0 L394.8 196.0 L409.8 196.0 L424.9 196.0 L440.0 195.2 L455.1 191.5 L470.2 191.5 L485.2 174.9 L500.3 172.1 L515.4 172.6 L530.5 182.2 L545.5 181.7 L560.6 171.4 L575.7 192.0 L590.8 178.4 L605.8 168.1 L620.9 179.2 L636.0 182.2 L651.1 180.2 L666.2 184.9 L681.2 158.3 L696.3 175.7 L711.4 178.2 L726.5 167.4 L741.5 187.7 L756.6 170.4 L771.7 184.7 L786.8 159.8 L801.8 92.0 L816.9 146.8 L832.0 189.0" pathLength="1" fill="none" stroke="url(#ln)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path class="area" d="M48.0 196.0 L63.1 195.0 L78.2 194.7 L93.2 194.5 L108.3 196.0 L123.4 196.0 L138.5 196.0 L153.5 196.0 L168.6 196.0 L183.7 196.0 L198.8 196.0 L213.8 196.0 L228.9 196.0 L244.0 196.0 L259.1 195.5 L274.2 195.2 L289.2 196.0 L304.3 194.2 L319.4 195.0 L334.5 196.0 L349.5 196.0 L364.6 196.0 L379.7 196.0 L394.8 196.0 L409.8 196.0 L424.9 195.2 L440.0 191.5 L455.1 191.5 L470.2 174.9 L485.2 172.1 L500.3 172.6 L515.4 182.2 L530.5 181.7 L545.5 171.4 L560.6 192.0 L575.7 178.4 L590.8 168.1 L605.8 179.2 L620.9 182.2 L636.0 180.2 L651.1 184.9 L666.2 158.3 L681.2 175.7 L696.3 178.2 L711.4 167.4 L726.5 187.7 L741.5 170.4 L756.6 184.7 L771.7 159.8 L786.8 92.0 L801.8 146.8 L816.9 171.9 L832.0 176.4 L832 196 L48 196 Z" fill="url(#ar)"/>
+  <path class="line" d="M48.0 196.0 L63.1 195.0 L78.2 194.7 L93.2 194.5 L108.3 196.0 L123.4 196.0 L138.5 196.0 L153.5 196.0 L168.6 196.0 L183.7 196.0 L198.8 196.0 L213.8 196.0 L228.9 196.0 L244.0 196.0 L259.1 195.5 L274.2 195.2 L289.2 196.0 L304.3 194.2 L319.4 195.0 L334.5 196.0 L349.5 196.0 L364.6 196.0 L379.7 196.0 L394.8 196.0 L409.8 196.0 L424.9 195.2 L440.0 191.5 L455.1 191.5 L470.2 174.9 L485.2 172.1 L500.3 172.6 L515.4 182.2 L530.5 181.7 L545.5 171.4 L560.6 192.0 L575.7 178.4 L590.8 168.1 L605.8 179.2 L620.9 182.2 L636.0 180.2 L651.1 184.9 L666.2 158.3 L681.2 175.7 L696.3 178.2 L711.4 167.4 L726.5 187.7 L741.5 170.4 L756.6 184.7 L771.7 159.8 L786.8 92.0 L801.8 146.8 L816.9 171.9 L832.0 176.4" pathLength="1" fill="none" stroke="url(#ln)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <g class="peak">
-    <circle cx="801.8" cy="92.0" r="4" fill="#0c0c0e" stroke="#7cffc4" stroke-width="2"/>
-    <text class="mono" x="801.8" y="80.0" text-anchor="end" fill="#7cffc4" font-size="11">peak 414/wk</text>
+    <circle cx="786.8" cy="92.0" r="4" fill="#0c0c0e" stroke="#7cffc4" stroke-width="2"/>
+    <text class="mono" x="786.8" y="80.0" text-anchor="end" fill="#7cffc4" font-size="11">peak 414/wk</text>
   </g>
-  <g class="mono" fill="#55555c" font-size="10" letter-spacing="1"><text x="78.2" y="222">JAN</text><text x="138.5" y="222">FEB</text><text x="198.8" y="222">MAR</text><text x="274.2" y="222">APR</text><text x="334.5" y="222">MAY</text><text x="409.8" y="222">JUN</text><text x="470.2" y="222">JUL</text><text x="530.5" y="222">AUG</text><text x="605.8" y="222">SEP</text><text x="666.2" y="222">OCT</text><text x="726.5" y="222">NOV</text><text x="801.8" y="222">DEC</text></g>
+  <g class="mono" fill="#55555c" font-size="10" letter-spacing="1"><text x="63.1" y="222">JAN</text><text x="123.4" y="222">FEB</text><text x="183.7" y="222">MAR</text><text x="259.1" y="222">APR</text><text x="319.4" y="222">MAY</text><text x="394.8" y="222">JUN</text><text x="455.1" y="222">JUL</text><text x="515.4" y="222">AUG</text><text x="590.8" y="222">SEP</text><text x="651.1" y="222">OCT</text><text x="711.4" y="222">NOV</text><text x="786.8" y="222">DEC</text></g>
 
   <line x1="48" x2="832" y1="246" y2="246" stroke="#fff" stroke-opacity=".08"/>
   <g class="mono">
-<g class="fig" style="animation-delay:0.50s"><text x="48" y="290" class="big">2357</text><text x="48" y="312" class="lbl">CONTRIBUTIONS</text></g>
-<g class="fig" style="animation-delay:0.62s"><text x="244" y="290" class="big">123</text><text x="244" y="312" class="lbl">ACTIVE DAYS</text></g>
-<g class="fig" style="animation-delay:0.74s"><text x="440" y="290" class="big">16</text><text x="440" y="312" class="lbl">LANGUAGES</text></g>
-<g class="fig" style="animation-delay:0.86s"><text x="636" y="290" class="big">19</text><text x="636" y="312" class="lbl">PUBLIC REPOS</text></g>
+<g class="fig" style="animation-delay:0.50s"><text x="48" y="290" class="big">2502</text><text x="48" y="312" class="lbl">CONTRIBUTIONS</text></g>
+<g class="fig" style="animation-delay:0.62s"><text x="244" y="290" class="big">126</text><text x="244" y="312" class="lbl">ACTIVE DAYS</text></g>
+<g class="fig" style="animation-delay:0.74s"><text x="440" y="290" class="big">17</text><text x="440" y="312" class="lbl">LANGUAGES</text></g>
+<g class="fig" style="animation-delay:0.86s"><text x="636" y="290" class="big">20</text><text x="636" y="312" class="lbl">PUBLIC REPOS</text></g>
   </g>
-  <g><rect class="seg" style="animation-delay:0.90s" x="48.0" y="350" width="239.9" height="8" rx="2" fill="#7cffc4"/><rect class="seg" style="animation-delay:0.98s" x="290.9" y="350" width="220.8" height="8" rx="2" fill="#d4d4d8"/><rect class="seg" style="animation-delay:1.06s" x="514.8" y="350" width="81.8" height="8" rx="2" fill="#a1a1a8"/><rect class="seg" style="animation-delay:1.14s" x="599.6" y="350" width="76.4" height="8" rx="2" fill="#75757d"/><rect class="seg" style="animation-delay:1.22s" x="679.0" y="350" width="41.4" height="8" rx="2" fill="#55555c"/><rect class="seg" style="animation-delay:1.30s" x="723.5" y="350" width="108.5" height="8" rx="2" fill="#3a3a40"/></g>
-  <g class="mono" fill="#a1a1a8" font-size="11"><rect x="48" y="376" width="8" height="8" rx="2" fill="#7cffc4"/><text x="62" y="384">JavaScript 31%</text><rect x="187.60000000000002" y="376" width="8" height="8" rx="2" fill="#d4d4d8"/><text x="201.60000000000002" y="384">TypeScript 29%</text><rect x="327.20000000000005" y="376" width="8" height="8" rx="2" fill="#a1a1a8"/><text x="341.20000000000005" y="384">Python 11%</text><rect x="437.20000000000005" y="376" width="8" height="8" rx="2" fill="#75757d"/><text x="451.20000000000005" y="384">C++ 10%</text><rect x="525.0" y="376" width="8" height="8" rx="2" fill="#55555c"/><text x="539.0" y="384">C# 5%</text><rect x="598.0" y="376" width="8" height="8" rx="2" fill="#3a3a40"/><text x="612.0" y="384">Other 14%</text></g>
+  <g><rect class="seg" style="animation-delay:0.90s" x="48.0" y="350" width="230.7" height="8" rx="2" fill="#7cffc4"/><rect class="seg" style="animation-delay:0.98s" x="281.7" y="350" width="212.3" height="8" rx="2" fill="#d4d4d8"/><rect class="seg" style="animation-delay:1.06s" x="497.0" y="350" width="78.7" height="8" rx="2" fill="#a1a1a8"/><rect class="seg" style="animation-delay:1.14s" x="578.7" y="350" width="73.5" height="8" rx="2" fill="#75757d"/><rect class="seg" style="animation-delay:1.22s" x="655.2" y="350" width="39.8" height="8" rx="2" fill="#55555c"/><rect class="seg" style="animation-delay:1.30s" x="698.0" y="350" width="134.0" height="8" rx="2" fill="#3a3a40"/></g>
+  <g class="mono" fill="#a1a1a8" font-size="11"><rect x="48" y="376" width="8" height="8" rx="2" fill="#7cffc4"/><text x="62" y="384">JavaScript 30%</text><rect x="187.60000000000002" y="376" width="8" height="8" rx="2" fill="#d4d4d8"/><text x="201.60000000000002" y="384">TypeScript 28%</text><rect x="327.20000000000005" y="376" width="8" height="8" rx="2" fill="#a1a1a8"/><text x="341.20000000000005" y="384">Python 10%</text><rect x="437.20000000000005" y="376" width="8" height="8" rx="2" fill="#75757d"/><text x="451.20000000000005" y="384">C++ 10%</text><rect x="525.0" y="376" width="8" height="8" rx="2" fill="#55555c"/><text x="539.0" y="384">C# 5%</text><rect x="598.0" y="376" width="8" height="8" rx="2" fill="#3a3a40"/><text x="612.0" y="384">Other 17%</text></g>
   </g>
 
   <style>
